@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F9FAFB" />
+  
+  <!-- Clouds -->
+  <circle cx="100" cy="100" r="50" fill="#E5E7EB" opacity="0.5" />
+  <circle cx="160" cy="120" r="60" fill="#E5E7EB" opacity="0.5" />
+  <circle cx="700" cy="500" r="80" fill="#E5E7EB" opacity="0.5" />
+
+  <!-- Plane -->
+  <g transform="translate(100, 150) rotate(-10)">
+    <!-- Fuselage -->
+    <path d="M100,200 Q100,150 200,150 H500 Q600,150 600,200 Q600,250 500,250 H200 Q100,250 100,200 Z" fill="#0F2137" />
+    
+    <!-- Wing -->
+    <path d="M300,200 L200,350 H350 L450,200 Z" fill="#2B2F33" />
+    <path d="M300,200 L350,100 H450 L400,200 Z" fill="#374151" /> <!-- Back wing -->
+
+    <!-- Tail -->
+    <path d="M550,150 L580,50 H500 L500,150 Z" fill="#D97706" />
+    
+    <!-- Engine -->
+    <rect x="250" y="260" width="80" height="30" rx="10" fill="#9CA3AF" />
+  </g>
+</svg>

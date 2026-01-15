@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F3F4F6" />
+  <circle cx="200" cy="150" r="80" fill="#D97706" />
+  <path d="M200,250 Q100,250 100,400 H300 Q300,250 200,250 Z" fill="#D97706" />
+  <!-- Hair Simulation -->
+  <path d="M140,150 Q200,50 260,150" stroke="white" stroke-width="0" fill="none" />
+</svg>

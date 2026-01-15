@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+   <rect width="600" height="600" fill="#0F2137" />
+   <text x="300" y="300" text-anchor="middle" fill="rgba(255,255,255,0.1)" font-size="120" font-weight="bold" font-family="sans-serif">EST. 2010</text>
+   
+   <!-- Abstract Warehouse Lines -->
+   <path d="M50,550 L50,150 L300,50 L550,150 V550 H50 Z" fill="none" stroke="#D97706" stroke-width="4" opacity="0.5" />
+   <rect x="100" y="300" width="100" height="250" fill="none" stroke="white" stroke-width="2" opacity="0.3" />
+   <rect x="250" y="250" width="100" height="300" fill="none" stroke="white" stroke-width="2" opacity="0.3" />
+   <rect x="400" y="300" width="100" height="250" fill="none" stroke="white" stroke-width="2" opacity="0.3" />
+</svg>

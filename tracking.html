@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Shipment | SwiftHaul Logistics</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Swift<span>Haul</span></a>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="tracking.html" class="nav-link active">Tracking</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="quote.html" class="btn btn-primary">Get Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header text-center">
+        <div class="container">
+            <h1>Track Your Shipment</h1>
+            <p class="mx-auto">Enter your tracking ID to see real-time updates.</p>
+        </div>
+    </div>
+
+    <section class="section-padding bg-light">
+        <div class="container" style="max-width: 800px;">
+            <div class="track-box">
+                <form id="tracking-form">
+                    <div class="form-group">
+                        <label for="tracking-id" class="form-label">Shipment / Bill of Lading Number</label>
+                        <div class="flex gap-1">
+                            <input type="text" id="tracking-id" class="form-control" placeholder="e.g., SH-8829104"
+                                required>
+                            <button type="submit" class="btn btn-primary">Track</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Simulation Result -->
+            <div id="tracking-result" class="tracking-result">
+                <div class="flex justify-between items-center mb-4"
+                    style="border-bottom: 1px solid #eee; padding-bottom: 1rem;">
+                    <div>
+                        <h3 class="text-h3" style="margin:0;">SH-8829104</h3>
+                        <p class="text-sm text-gray-500">Sea Freight • 20ft Container</p>
+                    </div>
+                    <div class="btn btn-outline-dark" style="font-size: 0.9rem; padding: 0.5rem 1rem;">
+                        In Transit
+                    </div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Step 1 -->
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">Oct 24, 2025 - 09:30 AM</div>
+                        <h4>Shipment Picked Up</h4>
+                        <p>Origin: Shanghai, China</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">Oct 26, 2025 - 04:15 PM</div>
+                        <h4>Loaded on Vessel</h4>
+                        <p>Vessel: NORTHERN JUPITER v.241</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">In Progress</div>
+                        <h4>Arrived at Transshipment Hub</h4>
+                        <p>Location: Singapore</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="tracking-future-step timeline-item" style="opacity: 0.5;">
+                        <div class="timeline-date">Est. Nov 12, 2025</div>
+                        <h4>Arrival at Final Destination</h4>
+                        <p>Destination: Tema Port, Ghana</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container grid grid-4">
+            <div class="footer-col">
+                <h3 class="logo mb-4">Swift<span>Haul</span></h3>
+                <p>Your trusted logistics partner for West Africa and beyond. Fast, reliable, and secure.</p>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html">Sea Freight</a></li>
+                    <li><a href="services.html">Air Freight</a></li>
+                    <li><a href="services.html">Road Freight</a></li>
+                    <li><a href="services.html">Warehousing</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="tracking.html">Track Shipment</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Contact</h4>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt mr-2"></i> Accra, Ghana</li>
+                    <li><i class="fas fa-phone mr-2"></i> +233 55 123 4567</li>
+                    <li><i class="fas fa-envelope mr-2"></i> info@swifthaul.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SwiftHaul Logistics Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

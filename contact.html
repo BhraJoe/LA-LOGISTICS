@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SwiftHaul Logistics</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Swift<span>Haul</span></a>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="tracking.html" class="nav-link">Tracking</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="quote.html" class="btn btn-primary">Get Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get a quote or reach out to our support team.</p>
+        </div>
+    </div>
+
+    <section class="section-padding">
+        <div class="container grid grid-2">
+            <!-- Contact Info -->
+            <div>
+                <h2 class="text-h2">Get in Touch</h2>
+                <p class="mb-4">We are available 24/7 to answer your logistics questions.</p>
+
+                <div class="feature-list">
+                    <div style="display:flex; margin-bottom: 2rem;">
+                        <div class="icon-box" style="margin-bottom:0; margin-right: 1.5rem;"><i
+                                class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Head Office</h4>
+                            <p>12 Independence Avenue,<br>Airport City, Accra, Ghana</p>
+                        </div>
+                    </div>
+                    <div style="display:flex; margin-bottom: 2rem;">
+                        <div class="icon-box" style="margin-bottom:0; margin-right: 1.5rem;"><i
+                                class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+233 55 123 4567<br>+233 30 222 3333</p>
+                        </div>
+                    </div>
+                    <div style="display:flex; margin-bottom: 2rem;">
+                        <div class="icon-box" style="margin-bottom:0; margin-right: 1.5rem;"><i
+                                class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>sales@swifthaul.com<br>support@swifthaul.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="contact-form-card">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" id="contact-name" name="name" class="form-control" placeholder="John Doe"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" id="contact-email" name="email" class="form-control"
+                            placeholder="john@company.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Service Interest</label>
+                        <select id="contact-service" name="service" class="form-control">
+                            <option>Sea Freight</option>
+                            <option>Air Freight</option>
+                            <option>Road Freight</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea id="contact-message" name="message" class="form-control" rows="5"
+                            placeholder="Tell us about your shipment..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section>
+        <div class="map-placeholder">
+            <div>
+                <i class="fas fa-map-marked-alt fa-3x mb-4"></i>
+                <p>Google Maps Embed Area</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container grid grid-4">
+            <div class="footer-col">
+                <h3 class="logo mb-4">Swift<span>Haul</span></h3>
+                <p>Your trusted logistics partner for West Africa and beyond. Fast, reliable, and secure.</p>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html">Sea Freight</a></li>
+                    <li><a href="services.html">Air Freight</a></li>
+                    <li><a href="services.html">Road Freight</a></li>
+                    <li><a href="services.html">Warehousing</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="tracking.html">Track Shipment</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Contact</h4>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt mr-2"></i> Accra, Ghana</li>
+                    <li><i class="fas fa-phone mr-2"></i> +233 55 123 4567</li>
+                    <li><i class="fas fa-envelope mr-2"></i> info@swifthaul.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SwiftHaul Logistics Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

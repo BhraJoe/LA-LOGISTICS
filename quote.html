@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get a Quote | SwiftHaul Logistics</title>
+    <meta name="description"
+        content="Request a free shipping quote for sea, air, or road freight. Get competitive rates for your cargo.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Swift<span>Haul</span></a>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="tracking.html" class="nav-link">Tracking</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="quote.html" class="btn btn-primary">Get Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Request a Quote</h1>
+            <p>Tell us about your shipment and we'll provide competitive rates within 24 hours.</p>
+        </div>
+    </div>
+
+    <section class="section-padding">
+        <div class="container" style="max-width: 900px;">
+            <div class="quote-form-card">
+                <form id="quote-form">
+                    <!-- Contact Info -->
+                    <h3 class="form-section-title"><i class="fas fa-user"></i> Contact Information</h3>
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label class="form-label">Full Name *</label>
+                            <input type="text" id="quote-name" name="name" class="form-control" placeholder="John Doe"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Company Name</label>
+                            <input type="text" id="quote-company" name="company" class="form-control"
+                                placeholder="Your Company Ltd.">
+                        </div>
+                    </div>
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label class="form-label">Email Address *</label>
+                            <input type="email" id="quote-email" name="email" class="form-control"
+                                placeholder="john@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone Number *</label>
+                            <input type="tel" id="quote-phone" name="phone" class="form-control"
+                                placeholder="+233 55 123 4567" required>
+                        </div>
+                    </div>
+
+                    <!-- Shipment Details -->
+                    <h3 class="form-section-title"><i class="fas fa-box"></i> Shipment Details</h3>
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label class="form-label">Service Type *</label>
+                            <select id="quote-service" name="service" class="form-control" required>
+                                <option value="">Select a service...</option>
+                                <option value="Sea Freight">Sea Freight</option>
+                                <option value="Air Freight">Air Freight</option>
+                                <option value="Road Freight">Road Freight</option>
+                                <option value="Warehousing">Warehousing & Distribution</option>
+                                <option value="Customs Clearance">Customs Clearance</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Cargo Type *</label>
+                            <select id="quote-cargo-type" name="cargoType" class="form-control" required>
+                                <option value="">Select cargo type...</option>
+                                <option value="General Goods">General Goods</option>
+                                <option value="Perishables">Perishables / Temperature Controlled</option>
+                                <option value="Hazardous">Hazardous Materials</option>
+                                <option value="Fragile">Fragile Items</option>
+                                <option value="Heavy Machinery">Heavy Machinery</option>
+                                <option value="Vehicles">Vehicles</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label class="form-label">Estimated Weight (kg)</label>
+                            <input type="number" id="quote-weight" name="weight" class="form-control"
+                                placeholder="e.g., 500">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Dimensions (L x W x H cm)</label>
+                            <input type="text" id="quote-dimensions" name="dimensions" class="form-control"
+                                placeholder="e.g., 100 x 80 x 60">
+                        </div>
+                    </div>
+
+                    <!-- Route -->
+                    <h3 class="form-section-title"><i class="fas fa-route"></i> Route Information</h3>
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label class="form-label">Origin (City, Country) *</label>
+                            <input type="text" id="quote-origin" name="origin" class="form-control"
+                                placeholder="e.g., Shanghai, China" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Destination (City, Country) *</label>
+                            <input type="text" id="quote-destination" name="destination" class="form-control"
+                                placeholder="e.g., Accra, Ghana" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Preferred Shipping Date</label>
+                        <input type="date" id="quote-date" name="shippingDate" class="form-control">
+                    </div>
+
+                    <!-- Additional Info -->
+                    <h3 class="form-section-title"><i class="fas fa-comment-alt"></i> Additional Information</h3>
+                    <div class="form-group">
+                        <label class="form-label">Special Requirements or Notes</label>
+                        <textarea id="quote-notes" name="notes" class="form-control" rows="4"
+                            placeholder="Any special handling, insurance requirements, or additional details..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                        <i class="fas fa-paper-plane"></i> Submit Quote Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid grid-4">
+            <div class="footer-col">
+                <h3 class="logo mb-4">Swift<span>Haul</span></h3>
+                <p>Your trusted logistics partner for West Africa and beyond. Fast, reliable, and secure.</p>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html">Sea Freight</a></li>
+                    <li><a href="services.html">Air Freight</a></li>
+                    <li><a href="services.html">Road Freight</a></li>
+                    <li><a href="services.html">Warehousing</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="tracking.html">Track Shipment</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Contact</h4>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt mr-2"></i> Accra, Ghana</li>
+                    <li><i class="fas fa-phone mr-2"></i> +233 55 123 4567</li>
+                    <li><i class="fas fa-envelope mr-2"></i> info@swifthaul.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SwiftHaul Logistics Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

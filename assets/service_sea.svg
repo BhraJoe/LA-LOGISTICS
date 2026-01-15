@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0F2137;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e3a5f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="800" height="600" fill="#F3F4F6" />
+  
+  <!-- Water -->
+  <path d="M0,450 Q200,480 400,450 T800,450 V600 H0 Z" fill="#3b82f6" opacity="0.1" />
+  <path d="M0,480 Q250,510 500,480 T800,480 V600 H0 Z" fill="#3b82f6" opacity="0.2" />
+
+  <!-- Ship Hull -->
+  <path d="M150,450 L200,550 H600 L650,450 Z" fill="url(#grad1)" />
+  
+  <!-- Containers -->
+  <rect x="220" y="380" width="80" height="70" fill="#D97706" /> <!-- Orange -->
+  <rect x="310" y="380" width="80" height="70" fill="#374151" /> <!-- Charcoal -->
+  <rect x="400" y="380" width="80" height="70" fill="#0F2137" /> <!-- Navy -->
+  <rect x="490" y="380" width="80" height="70" fill="#D97706" /> <!-- Orange -->
+  
+  <rect x="260" y="310" width="80" height="70" fill="#374151" />
+  <rect x="350" y="310" width="80" height="70" fill="#D97706" />
+  <rect x="440" y="310" width="80" height="70" fill="#0F2137" />
+
+  <!-- Bridge -->
+  <rect x="580" y="350" width="60" height="100" fill="white" />
+  <rect x="590" y="360" width="40" height="20" fill="#0F2137" />
+  <rect x="590" y="390" width="40" height="20" fill="#0F2137" />
+</svg>
