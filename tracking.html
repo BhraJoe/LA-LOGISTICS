@@ -5,131 +5,212 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Track Shipment | SwiftHaul Logistics</title>
+    <meta name="description" content="Real-time shipment tracking for your sea, air, and road freight cargo.">
     <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@500;700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
-    <header class="header">
-        <div class="container nav-container">
-            <a href="index.html" class="logo">Swift<span>Haul</span></a>
-            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
-            <nav class="nav-links">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-cube text-accent"></i> Swift<span class="text-white">Haul</span>
+            </a>
+
+            <div class="nav-links">
                 <a href="index.html" class="nav-link">Home</a>
                 <a href="services.html" class="nav-link">Services</a>
                 <a href="tracking.html" class="nav-link active">Tracking</a>
-                <a href="about.html" class="nav-link">About Us</a>
+                <a href="about.html" class="nav-link">About</a>
                 <a href="contact.html" class="nav-link">Contact</a>
-                <a href="quote.html" class="btn btn-primary">Get Quote</a>
-            </nav>
-        </div>
-    </header>
+            </div>
 
-    <div class="page-header text-center">
-        <div class="container">
-            <h1>Track Your Shipment</h1>
-            <p class="mx-auto">Enter your tracking ID to see real-time updates.</p>
+            <div class="nav-actions">
+                <a href="quote.html" class="btn btn-primary">Get Quote <i class="fas fa-arrow-right"></i></a>
+                <button class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="logo">SwiftHaul</span>
+            <button class="close-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="mobile-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="tracking.html">Tracking</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="quote.html" class="btn btn-primary full-width">Get a Quote</a>
         </div>
     </div>
 
-    <section class="section-padding bg-light">
-        <div class="container" style="max-width: 800px;">
-            <div class="track-box">
-                <form id="tracking-form">
-                    <div class="form-group">
-                        <label for="tracking-id" class="form-label">Shipment / Bill of Lading Number</label>
-                        <div class="flex gap-1">
-                            <input type="text" id="tracking-id" class="form-control" placeholder="e.g., SH-8829104"
-                                required>
-                            <button type="submit" class="btn btn-primary">Track</button>
-                        </div>
+    <!-- Hero / Title -->
+    <section class="hero-section" style="min-height: 40vh; padding-bottom: 0;">
+        <div class="hero-bg" style="background-image: url('assets/hero_bg.png'); filter: brightness(0.4);"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="container text-center fade-in-up">
+            <h1 class="hero-title" style="font-size: 3rem;">Track Your <span class="text-outline">Shipment</span></h1>
+            <p class="hero-subtitle mx-auto">Enter your tracking ID for real-time visibility.</p>
+        </div>
+    </section>
+
+    <!-- Tracking Section -->
+    <section class="section-padding bg-light" style="min-height: 60vh;">
+        <div class="container">
+            <!-- Tracking Form Card -->
+            <div class="glass-card fade-in-up"
+                style="max-width: 800px; margin: -5rem auto 3rem; background: white; border-top: 4px solid var(--accent-orange);">
+                <form id="tracking-form" action="tracking.html" method="GET">
+                    <div class="input-wrapper"
+                        style="border: 2px solid #e2e8f0; border-radius: 8px; margin-bottom: 1rem;">
+                        <input type="text" id="tracking-id" name="id" placeholder="Enter Tracking ID (e.g., SH-8829104)"
+                            required
+                            style="width: 100%; padding: 1.2rem; border: none; font-size: 1.1rem; outline: none;">
+                        <button type="submit" class="btn btn-primary" style="margin: 0.5rem; border-radius: 6px;">
+                            Track Cargo
+                        </button>
                     </div>
                 </form>
+                <div class="text-center text-gray text-sm">
+                    <i class="fas fa-info-circle text-accent"></i> Real-time data from our global GPS network.
+                </div>
             </div>
 
-            <!-- Simulation Result -->
-            <div id="tracking-result" class="tracking-result">
-                <div class="flex justify-between items-center mb-4"
-                    style="border-bottom: 1px solid #eee; padding-bottom: 1rem;">
-                    <div>
-                        <h3 class="text-h3" style="margin:0;">SH-8829104</h3>
-                        <p class="text-sm text-gray-500">Sea Freight • 20ft Container</p>
-                    </div>
-                    <div class="btn btn-outline-dark" style="font-size: 0.9rem; padding: 0.5rem 1rem;">
-                        In Transit
-                    </div>
-                </div>
-
-                <div class="timeline">
-                    <!-- Step 1 -->
-                    <div class="timeline-item completed">
-                        <div class="timeline-date">Oct 24, 2025 - 09:30 AM</div>
-                        <h4>Shipment Picked Up</h4>
-                        <p>Origin: Shanghai, China</p>
-                    </div>
-                    <!-- Step 2 -->
-                    <div class="timeline-item completed">
-                        <div class="timeline-date">Oct 26, 2025 - 04:15 PM</div>
-                        <h4>Loaded on Vessel</h4>
-                        <p>Vessel: NORTHERN JUPITER v.241</p>
-                    </div>
-                    <!-- Step 3 -->
-                    <div class="timeline-item">
-                        <div class="timeline-date">In Progress</div>
-                        <h4>Arrived at Transshipment Hub</h4>
-                        <p>Location: Singapore</p>
-                    </div>
-                    <!-- Step 4 -->
-                    <div class="tracking-future-step timeline-item" style="opacity: 0.5;">
-                        <div class="timeline-date">Est. Nov 12, 2025</div>
-                        <h4>Arrival at Final Destination</h4>
-                        <p>Destination: Tema Port, Ghana</p>
-                    </div>
-                </div>
+            <!-- Tracking Simulation Result (Hidden by default or shown if simulated) -->
+            <div id="tracking-result" class="tracking-result fade-in-up delay-200"
+                style="max-width: 800px; margin: 0 auto; background: white; padding: 2.5rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); display: none;">
+                <!-- Content injected by JS -->
             </div>
         </div>
     </section>
 
-    <footer class="footer">
-        <div class="container grid grid-4">
-            <div class="footer-col">
-                <h3 class="logo mb-4">Swift<span>Haul</span></h3>
-                <p>Your trusted logistics partner for West Africa and beyond. Fast, reliable, and secure.</p>
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">Swift<span>Haul</span></a>
+                    <p>Delivering trust and reliability across the globe. Your logistics success is our priority.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#sea">Sea Freight</a></li>
+                        <li><a href="services.html#air">Air Freight</a></li>
+                        <li><a href="services.html#road">Road Freight</a></li>
+                        <li><a href="services.html#warehousing">Warehousing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Logistics Way, Accra, Ghana</p>
+                    <p><i class="fas fa-envelope"></i> info@swifthaul.com</p>
+                    <p><i class="fas fa-phone"></i> +233 55 123 4567</p>
+                </div>
             </div>
-            <div class="footer-col">
-                <h4 class="footer-heading">Services</h4>
-                <ul class="footer-links">
-                    <li><a href="services.html">Sea Freight</a></li>
-                    <li><a href="services.html">Air Freight</a></li>
-                    <li><a href="services.html">Road Freight</a></li>
-                    <li><a href="services.html">Warehousing</a></li>
-                </ul>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SwiftHaul Logistics. All rights reserved.</p>
             </div>
-            <div class="footer-col">
-                <h4 class="footer-heading">Company</h4>
-                <ul class="footer-links">
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="tracking.html">Track Shipment</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4 class="footer-heading">Contact</h4>
-                <ul class="footer-links">
-                    <li><i class="fas fa-map-marker-alt mr-2"></i> Accra, Ghana</li>
-                    <li><i class="fas fa-phone mr-2"></i> +233 55 123 4567</li>
-                    <li><i class="fas fa-envelope mr-2"></i> info@swifthaul.com</li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 SwiftHaul Logistics Ltd. All rights reserved.</p>
         </div>
     </footer>
 
     <script src="js/main.js"></script>
+    <style>
+        /* Specific Styles for Tracking Page */
+        .timeline {
+            position: relative;
+            padding-left: 2.5rem;
+            margin-top: 2rem;
+            border-left: 2px solid #e2e8f0;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2.5rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3rem;
+            top: 0;
+            width: 1.2rem;
+            height: 1.2rem;
+            background: white;
+            border: 3px solid #cbd5e1;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item.completed::before {
+            background: var(--accent-orange);
+            border-color: var(--accent-orange);
+            box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.2);
+        }
+
+        .timeline-date {
+            font-size: 0.85rem;
+            color: #64748b;
+            font-weight: 500;
+            margin-bottom: 0.25rem;
+        }
+
+        .timeline-item h4 {
+            font-size: 1.1rem;
+            color: var(--primary-navy);
+            margin-bottom: 0.25rem;
+            font-family: var(--font-main);
+            font-weight: 700;
+        }
+
+        .timeline-item p {
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .input-wrapper {
+                flex-direction: column;
+            }
+
+            .input-wrapper button {
+                width: auto;
+                margin: 0.5rem;
+            }
+        }
+    </style>
 </body>
 
 </html>

@@ -4,134 +4,269 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | SwiftHaul Logistics</title>
+    <title>Our Services | SwiftHaul Logistics</title>
+    <meta name="description"
+        content="Comprehensive global logistics services including Sea Freight, Air Cargo, and Road Transportation.">
     <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@500;700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
-    <header class="header">
-        <div class="container nav-container">
-            <a href="index.html" class="logo">Swift<span>Haul</span></a>
-            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
-            <nav class="nav-links">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-cube text-accent"></i> Swift<span class="text-white">Haul</span>
+            </a>
+
+            <div class="nav-links">
                 <a href="index.html" class="nav-link">Home</a>
                 <a href="services.html" class="nav-link active">Services</a>
                 <a href="tracking.html" class="nav-link">Tracking</a>
-                <a href="about.html" class="nav-link">About Us</a>
+                <a href="about.html" class="nav-link">About</a>
                 <a href="contact.html" class="nav-link">Contact</a>
-                <a href="quote.html" class="btn btn-primary">Get Quote</a>
-            </nav>
-        </div>
-    </header>
+            </div>
 
-    <div class="page-header">
-        <div class="container">
-            <h1>Our Services</h1>
-            <p>End-to-end supply chain solutions tailored to your industry.</p>
+            <div class="nav-actions">
+                <a href="quote.html" class="btn btn-primary">Get Quote <i class="fas fa-arrow-right"></i></a>
+                <button class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="logo">SwiftHaul</span>
+            <button class="close-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="mobile-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="tracking.html">Tracking</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="quote.html" class="btn btn-primary full-width">Get a Quote</a>
         </div>
     </div>
 
+    <!-- Page Header / Hero -->
+    <section class="hero-section" style="min-height: 50vh; padding-bottom: 0;">
+        <div class="hero-bg" style="background-image: url('assets/hero_bg.png');"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="container text-center fade-in-up">
+            <span class="hero-tag">What We Do</span>
+            <h1 class="hero-title" style="font-size: 3.5rem;">Global Logistics <br> <span
+                    class="text-outline">Solutions</span></h1>
+            <p class="hero-subtitle mx-auto" style="max-width: 700px;">
+                End-to-end supply chain mastery. We connect markets, streamline customs, and deliver peace of mind.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sea Freight -->
     <section class="section-padding" id="sea">
-        <div class="container grid grid-2 items-center">
-            <div class="order-2">
-                <div class="icon-box-lg"><i class="fas fa-ship"></i></div>
-                <h2 class="text-h2">Sea Freight</h2>
-                <p class="mb-4">Our ocean freight services are the backbone of global trade. We offer Full Container
-                    Load (FCL) and Less than Container Load (LCL) shipments to and from major ports worldwide.</p>
-                <ul class="feature-list">
-                    <li><i class="fas fa-check"></i> Port-to-Port & Door-to-Door</li>
-                    <li><i class="fas fa-check"></i> Customs Brokerage Included</li>
-                    <li><i class="fas fa-check"></i> Project Cargo & Break Bulk</li>
+        <div class="container grid-2-col">
+            <div class="service-content fade-in-up">
+                <div class="icon-circle mb-4">
+                    <i class="fas fa-ship"></i>
+                </div>
+                <h2 class="section-title">Sea Freight</h2>
+                <p class="text-gray mb-4">
+                    Our ocean freight services are the backbone of global trade. We offer customized solutions for Full
+                    Container Load (FCL)
+                    and Less than Container Load (LCL) shipments, connecting you to major ports across every continent.
+                </p>
+                <ul class="feature-list-modern">
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span><strong>Global Network:</strong> Access to all major shipping lines and alliances.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span><strong>Cost-Effective:</strong> Competitive rates for bulk and heavy cargo.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span><strong>Project Cargo:</strong> Specialized handling for oversized equipment.</span>
+                    </li>
                 </ul>
-                <a href="contact.html" class="btn btn-primary">Request Sea Rate</a>
+                <a href="quote.html" class="btn btn-primary mt-4">Request Sea Rate</a>
             </div>
-            <div class="service-img-block order-1">
-                <img src="assets/service_sea.svg" alt="Sea Freight Vessel" class="service-img-fit">
+
+            <div class="service-image-container fade-in-up delay-200">
+                <div class="card-bg"
+                    style="background-image: url('assets/service_sea.svg'); background-size: contain; background-repeat: no-repeat; opacity: 0.8; position: relative; height: 100%;">
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="section-padding bg-light" id="air">
-        <div class="container grid grid-2 items-center">
-            <div class="service-img-block">
-                <img src="assets/service_air.jpg" alt="Air Freight Cargo Plane" class="service-img-fit">
+    <!-- Air Freight -->
+    <section class="section-padding bg-dark" id="air">
+        <div class="container grid-2-col">
+            <div class="service-image-container order-2-mobile fade-in-up">
+                <div class="card-bg"
+                    style="background-image: url('assets/service_air.jpg'); opacity: 0.6; position: relative; height: 100%;">
+                </div>
             </div>
-            <div>
-                <div class="icon-box-lg"><i class="fas fa-plane"></i></div>
-                <h2 class="text-h2">Air Freight</h2>
-                <p class="mb-4">When time is critical, our air freight services deliver. We have partnerships with major
-                    commercial airlines and dedicated cargo carriers to ensure your goods arrive on schedule.</p>
-                <ul class="feature-list">
-                    <li><i class="fas fa-check"></i> Express / Priority Shipping</li>
-                    <li><i class="fas fa-check"></i> Consolidation Services</li>
-                    <li><i class="fas fa-check"></i> Perishable Goods Handling</li>
+
+            <div class="service-content fade-in-up delay-200">
+                <div class="icon-circle mb-4" style="background: white; color: var(--accent-orange);">
+                    <i class="fas fa-plane"></i>
+                </div>
+                <h2 class="section-title text-white">Air Freight</h2>
+                <p class="text-gray mb-4">
+                    When speed is non-negotiable, our air freight solutions deliver. We leverage strategic partnerships
+                    with commercial and cargo airlines to ensure your critical shipments arrive on time, every time.
+                </p>
+                <ul class="feature-list-modern">
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span class="text-white"><strong>Express Service:</strong> Next-flight-out options for urgent
+                            cargo.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span class="text-white"><strong>Consolidation:</strong> Scheduled flights to reduce
+                            costs.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span class="text-white"><strong>Perishables:</strong> Cold chain management for sensitive
+                            goods.</span>
+                    </li>
                 </ul>
-                <a href="contact.html" class="btn btn-primary">Request Air Rate</a>
+                <a href="quote.html" class="btn btn-primary mt-4">Request Air Rate</a>
             </div>
         </div>
     </section>
 
+    <!-- Road Freight -->
     <section class="section-padding" id="road">
-        <div class="container grid grid-2 items-center">
-            <div class="order-2">
-                <div class="icon-box-lg"><i class="fas fa-truck"></i></div>
-                <h2 class="text-h2">Road Freight</h2>
-                <p class="mb-4">Our extensive trucking network covers Ghana and the entire West African sub-region
-                    (ECOWAS). We provide reliable cross-border transport with GPS-tracked fleets.</p>
-                <ul class="feature-list">
-                    <li><i class="fas fa-check"></i> Full Truckload (FTL)</li>
-                    <li><i class="fas fa-check"></i> Groupage (LTL)</li>
-                    <li><i class="fas fa-check"></i> Cold Chain Logistics</li>
+        <div class="container grid-2-col">
+            <div class="service-content fade-in-up">
+                <div class="icon-circle mb-4">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h2 class="section-title">Road Freight</h2>
+                <p class="text-gray mb-4">
+                    Bridging the gap between ports and final destinations. Our extensive trucking fleet covers
+                    Ghana and the entire West African (ECOWAS) sub-region with real-time GPS tracking.
+                </p>
+                <ul class="feature-list-modern">
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span><strong>FTL & LTL:</strong> Full truckload or groupage options available.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span><strong>Cross-Border:</strong> Expert handling of border documentation.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check"></i>
+                        <span><strong>Last Mile:</strong> Reliable delivery to warehouses and storefronts.</span>
+                    </li>
                 </ul>
-                <a href="contact.html" class="btn btn-primary">Request Trucking Quote</a>
+                <a href="quote.html" class="btn btn-primary mt-4">Request Trucking Quote</a>
             </div>
-            <div class="service-img-block order-1">
-                <img src="assets/service_road.jpg" alt="Road Freight Truck" class="service-img-fit">
+
+            <div class="service-image-container fade-in-up delay-200">
+                <div class="card-bg"
+                    style="background-image: url('assets/service_road.jpg'); opacity: 0.9; position: relative; height: 100%;">
+                </div>
             </div>
         </div>
     </section>
 
-    <footer class="footer">
-        <div class="container grid grid-4">
-            <div class="footer-col">
-                <h3 class="logo mb-4">Swift<span>Haul</span></h3>
-                <p>Your trusted logistics partner for West Africa and beyond. Fast, reliable, and secure.</p>
-            </div>
-            <div class="footer-col">
-                <h4 class="footer-heading">Services</h4>
-                <ul class="footer-links">
-                    <li><a href="services.html">Sea Freight</a></li>
-                    <li><a href="services.html">Air Freight</a></li>
-                    <li><a href="services.html">Road Freight</a></li>
-                    <li><a href="services.html">Warehousing</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4 class="footer-heading">Company</h4>
-                <ul class="footer-links">
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="tracking.html">Track Shipment</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4 class="footer-heading">Contact</h4>
-                <ul class="footer-links">
-                    <li><i class="fas fa-map-marker-alt mr-2"></i> Accra, Ghana</li>
-                    <li><i class="fas fa-phone mr-2"></i> +233 55 123 4567</li>
-                    <li><i class="fas fa-envelope mr-2"></i> info@swifthaul.com</li>
-                </ul>
+    <!-- CTA Section -->
+    <section class="section-padding bg-light text-center">
+        <div class="container">
+            <div class="glass-card" style="max-width: 800px; margin: 0 auto;">
+                <h2 class="section-title">Ready to Ship?</h2>
+                <p class="text-gray mb-4">Get a competitive quote for your next shipment within 24 hours.</p>
+                <a href="quote.html" class="btn btn-primary">Get a Free Quote Now</a>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 SwiftHaul Logistics Ltd. All rights reserved.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">Swift<span>Haul</span></a>
+                    <p>Delivering trust and reliability across the globe. Your logistics success is our priority.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#sea">Sea Freight</a></li>
+                        <li><a href="services.html#air">Air Freight</a></li>
+                        <li><a href="services.html#road">Road Freight</a></li>
+                        <li><a href="services.html#warehousing">Warehousing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Logistics Way, Accra, Ghana</p>
+                    <p><i class="fas fa-envelope"></i> info@swifthaul.com</p>
+                    <p><i class="fas fa-phone"></i> +233 55 123 4567</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SwiftHaul Logistics. All rights reserved.</p>
+            </div>
         </div>
     </footer>
 
     <script src="js/main.js"></script>
+    <style>
+        .service-image-container {
+            height: 400px;
+            border-radius: 12px;
+            overflow: hidden;
+            background-color: #f1f5f9;
+        }
+
+        @media (max-width: 768px) {
+            .order-2-mobile {
+                order: 2;
+            }
+
+            .hero-section {
+                min-height: 40vh !important;
+                padding-top: 6rem;
+            }
+        }
+    </style>
 </body>
 
 </html>
